@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<index version="1" name="teebs-12 Alignus Sapiens" commit="a749669ce05d53bae3a5a0abf3d46b87c0697e98">
+  <category name="Audio">
+    <reapack name="AlignusSapiens.lua" type="script" desc="Alignus Sapiens: line up doubles and backing vocals to a guide vocal with stretch markers">
+      <metadata>
+        <description>{\rtf1\ansi\deff0{\fonttbl{\f0 \fswiss Helvetica;}}\f0\fs20
+Select the guide track (the vocal to follow) and run Alignus Sapiens. The track under it is ticked to line up; tick any other tracks in the dropdown. Every audio item on a ticked track is lined up to the guide. It compares how the guide and each dub sound over time (20 frequency bands, every 10 ms), finds the timing path that bends the dub onto the guide, and writes as few stretch markers as it can: in gaps, breaths and consonants where possible, never splitting an attack, with sung notes kept close to normal speed. Tightness sets how closely the dub follows, and the A/B button compares with how it was. Only the dubs' stretch markers, stretch engine and marker crossfade change, and "Reset to original" puts them back. The whole take is aligned unless "Only the time selection" is ticked. Requires REAPER 6.20+ and ReaImGui 0.10+ (ReaPack: ReaTeam Extensions).
+}</description>
+        <link rel="website">https://github.com/teebs-12/alignus-sapiens</link>
+      </metadata>
+      <version name="0.6.1" author="teebs-12" time="2026-12-13T08:43:55Z">
+        <source file="AlignusSapiens.lua" hash="1220653e57cbb55eb065a1b0320f7d40ed35966d2d9653ad1cd7a32d40dd1dbbc677" main="main">https://github.com/teebs-12/alignus-sapiens/raw/a749669ce05d53bae3a5a0abf3d46b87c0697e98/AlignusSapiens.lua</source>
+        <source file="lib/dtw.lua" hash="1220a2a4966365c2705b3d59b9c6099de0c9eb123c108776b931788f88dd56e33070">https://github.com/teebs-12/alignus-sapiens/raw/a749669ce05d53bae3a5a0abf3d46b87c0697e98/lib/dtw.lua</source>
+        <source file="lib/features.lua" hash="1220c44e80d64d07232a932d6d0dd155d6ae3c3f578d03094dabed5141661c20c8d6">https://github.com/teebs-12/alignus-sapiens/raw/a749669ce05d53bae3a5a0abf3d46b87c0697e98/lib/features.lua</source>
+        <source file="lib/fft.lua" hash="1220df7e21e5be0625f5d98eae8c2b269b8d74e051a56eb11ed1475e374690a3deca">https://github.com/teebs-12/alignus-sapiens/raw/a749669ce05d53bae3a5a0abf3d46b87c0697e98/lib/fft.lua</source>
+        <source file="lib/session.lua" hash="12207a598377f624acfcfe9dbe5471d9e83c0f38cad0e680ea774e6b756ed0bf68c4">https://github.com/teebs-12/alignus-sapiens/raw/a749669ce05d53bae3a5a0abf3d46b87c0697e98/lib/session.lua</source>
+        <source file="lib/warp.lua" hash="1220cdf3d580f08d813bef6f4a7a38aa8e4a2a592b5a5c5537dfe5d12043caf4d11e">https://github.com/teebs-12/alignus-sapiens/raw/a749669ce05d53bae3a5a0abf3d46b87c0697e98/lib/warp.lua</source>
+        <changelog>First ReaPack release. Select the guide vocal track and run Alignus Sapiens; the track under it is ticked to line up, and any other tracks can be ticked in the dropdown.
+- Timing found by comparing how the takes sound over time, written as few, well-placed stretch markers: in gaps, breaths and consonants where possible, with sung notes kept close to normal speed.
+- Tightness, Smooth held notes and other settings update the sound live after an Align.
+- Stretch engine and marker crossfade per aligned take; A/B, Undo and Reset to original. Full history: CHANGELOG.md.</changelog>
+      </version>
+    </reapack>
+  </category>
+  <metadata>
+    <link rel="website">https://github.com/teebs-12/alignus-sapiens</link>
+  </metadata>
+</index>
