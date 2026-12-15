@@ -1,7 +1,7 @@
 # Alignus Sapiens
 
-A REAPER script that lines up vocal doubles and backing vocals to a guide vocal, the way VocAlign does, using
-REAPER's own stretch markers.
+REAPER script: line up vocal doubles and backing vocals to a guide vocal, VocAlign-style, with few well-placed
+stretch markers (in gaps, breaths and consonants; sung notes kept near normal speed).
 
 You record a lead vocal and a double. Some words in the double come in a little early, others a little late,
 and the two flam and smear. Alignus Sapiens listens to both, works out where every word of the double should
